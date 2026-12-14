@@ -13,9 +13,6 @@ real research. Only interactive live demos, no slides.
 | Thu 17 Dec 2026, 18:00–20:00 | No. 2 · ETH Zurich | [luma.com/8fm74ml7](https://luma.com/8fm74ml7) |
 | Thu 28 Jan 2027, 18:00–20:00 | No. 3 · ETH Zurich | [luma.com/4jobc0ey](https://luma.com/4jobc0ey) |
 
-Past: No. 1 on 19 Nov 2026 ([Luma page](https://luma.com/x9ale5q2)). All events, with their demos, are
-on [aiagentsforscience.com/events](https://aiagentsforscience.com/events/).
-
 ## What is here
 
 | Repository | What |
